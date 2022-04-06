@@ -1,4 +1,3 @@
-# Fractured Skeleton
 A reanimated skeleton that has seen one too many battles, and now wanders the caves aimlessly.
 
 ## Behaviour And Tactics
