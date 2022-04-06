@@ -1,2 +1,0 @@
-Cave Bat
-Vampire Bat[
