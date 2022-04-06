@@ -2,7 +2,7 @@
 
 [Vampire Bat](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Vampire-Bat)
 
-[Skeleton Lunatic](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Lunatic)
+[Skeleton Charger](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Charger)
 
 [Skeleton Grabber](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Grabber)
 
