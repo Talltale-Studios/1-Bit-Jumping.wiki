@@ -4,6 +4,8 @@
 
 [Monster Crawler Beetle](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Monster-Crawler-Beetle)
 
+[Narkfly](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Narkfly)
+
 [Batling](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Batling)
 
 [Cave Bat](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Cave-Bat)
