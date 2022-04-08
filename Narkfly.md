@@ -1,5 +1,5 @@
 ## Journal Entry
-An annoying fly-like creature that flies around seemingly completely unaware of its surroundings. They often fly into spike pits and the waiting maws of local predators. It is simply astounding that they have not yet gone extinct.
+An annoying fly-like creature that flies around seemingly completely unaware of its surroundings. Narkflies often bump into walls and fly into spike pits and the waiting maws of local predators. It is simply astounding that these dimwitted creatures have not yet gone extinct.
 
 ## Lore
 
