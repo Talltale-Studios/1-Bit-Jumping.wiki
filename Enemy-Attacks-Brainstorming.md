@@ -1,0 +1,1 @@
+Throw a bunch of knives in a cone shape, each traveling at a slightly different angle. The knives travel in a straight line and stop moving just before they would've hit a surface, hovering in place. After a knife has stopped moving it turns toward the current position of the Player and flies straight in that direction, this time breaking/disappearing when it hits a surface.
