@@ -1,3 +1,9 @@
+[Common Crawler Beetle](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Common-Crawler-Beetle)
+
+[Armoured Crawler Beetle](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Armoured-Crawler-Beetle)
+
+[Monster Crawler Beetle](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Monster-Crawler-Beetle)
+
 [Batling](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Batling)
 
 [Cave Bat](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Cave-Bat)
