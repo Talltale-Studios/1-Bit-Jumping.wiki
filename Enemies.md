@@ -16,9 +16,9 @@
 
 [Skeleton Walker](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Walker)
 
-[Skeleton Charger](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Charger)
-
 [Skeleton Pouncer](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Grabber)
+
+[Skeleton Charger](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Charger)
 
 [Skeleton Leaper](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Leaper)
 
@@ -29,3 +29,5 @@
 [Skeleton Javelineer](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Javelineer)
 
 [Skeleton Archer](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Archer)
+
+[Skeleton Mage](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Mage)
