@@ -1,5 +1,7 @@
 ## Journal Entry
+A large beetle-like insect that can be found crawling along the walls and ceilings of the tunnels and caverns. Due to its young age, its outer shell is still very soft.
 
+Note: It can be easily knocked off the walls and ceilings if you give it a good hard whack, but watch out it doesn't fall on you!
 
 ## Lore
 
