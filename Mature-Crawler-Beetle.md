@@ -1,5 +1,5 @@
 ## Journal Entry
-As Crawler Beetles age they continue growing and their outer shells keep strengthening. This one has grown to nearly double its usual size, and its outer shell is now quite resistant to attacks. 
+As Crawler Beetles mature they continue growing and their outer shells keep hardening. This one has grown to nearly double its usual size, and its outer shell is now quite resistant to attacks. 
 
 Note: Hitting it will scare it and cause it to run faster, so be careful it doesn't trample you in this state. Unlike its younger mates, this one has a very strong hold on the surface it is on, so it cannot be simply knocked back or knocked off the wall.
 
