@@ -1,16 +1,20 @@
-[Common Crawler Beetle](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Common-Crawler-Beetle)
+[Juvenile Crawler Beetle](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Juvenile-Crawler-Beetle)
 
-[Armoured Crawler Beetle](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Armoured-Crawler-Beetle)
+[Mature Crawler Beetle](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Mature-Crawler-Beetle)
 
-[Monster Crawler Beetle](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Monster-Crawler-Beetle)
+[Elderly Crawler Beetle](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Elderly-Crawler-Beetle)
 
 [Narkfly](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Narkfly)
+
+[Giant Narkfly](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Giant-Narkfly)
 
 [Batling](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Batling)
 
 [Cave Bat](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Cave-Bat)
 
 [Vampire Bat](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Vampire-Bat)
+
+[Skeleton Walker](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Walker)
 
 [Skeleton Charger](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Skeleton-Charger)
 
