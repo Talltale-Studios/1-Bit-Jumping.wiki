@@ -6,7 +6,7 @@
 
 [Narkfly](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Narkfly)
 
-[Giant Narkfly](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Giant-Narkfly)
+[Huge Narkfly](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Huge-Narkfly)
 
 [Batling](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Batling)
 
