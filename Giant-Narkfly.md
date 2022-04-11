@@ -1,7 +1,7 @@
 ## Journal Entry
-A Narkfly that has grown to exceptional size. How this one has survived long enough to grow so large is beyond me.
+A Narkfly that has grown to exceptional size.
 
-Note: These huge Narkflies can fly quite a bit faster than their smaller brethren. Its size also makes it much more resistant to knockbacks.
+Note: This huge Narkflies can fly quite a bit faster than its smaller brethren. Its size also makes it much more resistant to knockbacks.
 
 ## Lore
 
