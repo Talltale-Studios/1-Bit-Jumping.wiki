@@ -50,4 +50,4 @@ An upgrade to the Air Dash ability. Unlocked by the Boots of the Shadow Walker i
 Unlocked by the Super Dasher item. Cast with the SUPER DASH key. Channel to drain mana and charge up a spell that, when fully charged and eventually cast, will launch the player forwards at incredible speeds. Continuing to hold down the SUPER DASH key while it is fully charged will postpone the ability from being cast until the SUPER DASH key is released.
 
 ## Wall Climbing
-Unlocked by the Climbing Claws item. Cling to walls by pressing the corresponding movement key 
+Unlocked by the Climbing Claws item. Cling to walls, slide down them, and leap off them. Holding the LEFT key down will allow the player to cling to walls on their left. Holding the RIGHT key down will allow the player to cling to walls on their right. Holding the DOWN key in addition to that will allow the player to slide down the wall. Tapping the JUMP key will allow the player to lead off of the wall at a 45° angle.
