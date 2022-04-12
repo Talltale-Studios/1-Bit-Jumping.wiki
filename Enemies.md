@@ -8,9 +8,11 @@
 
 [Huge Narkfly](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Huge-Narkfly)
 
-[Batling](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Batling)
+[Cave Batling](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Batling)
 
 [Cave Bat](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Cave-Bat)
+
+[Vampire Batling](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Vampire-Batling)
 
 [Vampire Bat](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Vampire-Bat)
 
