@@ -1,14 +1,14 @@
 # Spells
 Spells are skills the Player can activate by either holding the CHANNEL key or tapping the CAST key while neutral (Vengeful Spirit/Shade Soul) or while holding UP (Howling Wraiths/Abyss Shriek) or DOWN (Desolate Dive/Descending Dark). The CHANNEL/CAST key can perform the functions of both the CHANNEL and CAST keys on one keybind, by either holding it down to CHANNEL or tapping it to CAST.
 
-If the player is in the process of casting a channeled ability they can, before the channeling is complete, still change what ability they want to be casted. For example if the player starts channeling they can, if they do so before the 33 mana is finished being drained, then also hold the UP key to have Mana Flight be casted, or the DOWN key to have Mana Blast be casted.
-
 ## Channeled Spells
 Channeled spells cost 33 mana to finish casting.
 
 Channeled spells take 1.141 seconds to channel including the initial startup time of 0.25 seconds, with the exception of Mana Heal which benefits from a reduced casting time of 0.891 and no startup time if the ability is being continuously channeled after the first cast.
 
 If the Player does not have enough mana, it is not possible to use any channeled spells. And if a channeled spell is used while at full health, or the full cast is not performed, drained mana is still used up without having any effect. Getting hit by an enemy interrupts casting and wastes any mana used during the incomplete cast.
+
+If the player is in the process of casting a channeled ability they can change what ability should be cast once the channeling is done. For example, if the player starts channeling Mana Heal they can then also hold the UP key to cause Mana Flight to be cast once channeling is complete, or the DOWN key to cause Mana Blast to be cast.
 
 ### Mana Heal
 Cast by holding the CHANNEL or CHANNEL/CAST key. Channel to drain mana and regenerate health at a rate of 1 Health Stone per 33 mana.
@@ -35,16 +35,19 @@ Cast by tapping the CAST or CHANNEL/CAST key while holding the DOWN key. Dives d
 
 
 # Abilities
-Abilities are skills the Player can find throughout the game that make traversing the game world easier.
+Abilities are skills that make traversing the game world easier. These skills are unlocked by Items found throughout the game.
 
-## Forward Dash
-Dash forward along the ground or through the air.
+## Dash
+Unlocked by the Boots of the Rogue item. Cast with the DASH key. Dash forward or backward along the ground.
 
-## Backward Dash
-Dash backward along the ground or through the air. The range of Backward Dash is shorter than that of Forward Dash.
+## Air Dash
+An upgrade to the Dash ability. Unlocked by the Boots of the Air Walker item. Cast with the DASH key. Dash forward or backward along the ground or through the air.
+
+## Shadow Dash
+An upgrade to the Air Dash ability. Unlocked by the Boots of the Shadow Walker item. Cast with the DASH key. Dash forward or backward along the ground or through the air. You can dash through enemies and their attacks without taking damage.
 
 ## Super Dash
-Channel the ability and release it to launch yourself through the air at incredible speeds. Can only be used while the wearer is standing on level ground or clinging to a wall.
+Unlocked by the Super Dasher item. Cast with the SUPER DASH key. Channel to drain mana and charge up a spell that, when fully charged and eventually cast, will launch the player forwards at incredible speeds. Continuing to hold down the SUPER DASH key while it is fully charged will postpone the ability from being cast until the SUPER DASH key is released.
 
-## Climbing Claw
-
+## Wall Climbing
+Unlocked by the Climbing Claws item. Cling to walls by pressing the corresponding movement key 
