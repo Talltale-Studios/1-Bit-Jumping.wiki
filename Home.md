@@ -6,6 +6,8 @@ Welcome to the wiki!
 
 [Lore](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Lore)
 
-[Areas](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Areas)
+[Exploration](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Exploration)
 
-[Enemies](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Enemies)
+[NPCs](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/NPCs)
+
+[Combat](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Combat)
