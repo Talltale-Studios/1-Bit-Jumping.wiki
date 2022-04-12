@@ -2,7 +2,7 @@
 
 [Benches](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Benches)
 
-[Fast Travel](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Fast Travel)
+[Fast Travel](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Fast-Travel)
 
 [Points of Interest](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Points-of-Interest)
 
