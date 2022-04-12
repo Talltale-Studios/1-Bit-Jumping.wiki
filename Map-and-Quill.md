@@ -1,4 +1,4 @@
-The Map and Quill are [Items](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Items) the Player must find in order to be able to chart the various rooms, passages, and chambers within the game.
+The Map and Quill are [Items](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Items) the Player must find in order to be able to chart the various rooms, passages, and chambers within the game world.
 
 To start mapping an area, an incomplete area map must first be purchased from Einstein's Apprentice. If Einstein's Apprentice is missed in an area (usually by defeating the area boss or by exploring enough of that area without talking to them), then Einstein will sell the map of that area for a slightly higher price in Town.
 
