@@ -6,6 +6,8 @@ Welcome to the wiki!
 
 [Lore](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Lore)
 
+[The Player](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/The-Player)
+
 [Exploration](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Exploration)
 
 [NPCs](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/NPCs)
