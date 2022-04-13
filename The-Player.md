@@ -6,4 +6,10 @@
 
 [Items](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Items)
 
-[Spells and Abilities](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Spells-and-Abilities)
+[Upgrade Modules](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Upgrade Modules)
+
+[Powers and Abilities](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Spells-and-Abilities)
+
+[Augments](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Augments)
+
+[Subroutines](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Subroutines)
