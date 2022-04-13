@@ -1,6 +1,8 @@
-[Health and Mana](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Health-and-Mana)
+[Health and Mana](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Health-and-Energy)
 
 [Weapons](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Weapons)
+
+[Weapon Special Techniques](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Weapon-Special-Techniques)
 
 [Items](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Items)
 
@@ -8,4 +10,4 @@
 
 [Augments](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Augments)
 
-[Powers and Abilities](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Spells-and-Abilities)
+[Powers and Abilities](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Powers-and-Abilities)
