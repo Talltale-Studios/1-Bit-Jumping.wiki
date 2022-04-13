@@ -2,6 +2,8 @@ Welcome to the wiki!
 
 # Index
 
+[Controls](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Controls)
+
 [Story](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Story)
 
 [Lore](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Lore)
