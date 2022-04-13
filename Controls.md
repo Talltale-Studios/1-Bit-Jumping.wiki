@@ -3,3 +3,17 @@ The game contains remappable controls for both the Keyboard and an Xbox, Dualsho
 ## JUMP
 Jump, bounce off walls with Climbing Claw, and activate Air Jump Module while in mid-air.
 
+## ATTACK
+Attack with your melee weapon. Hold to use/charge your weapon's Special Attacks.
+
+## CHANNEL/CAST
+Tap to cast non-channeled Powers, hold to cast Channeled Powers.
+
+
+
+
+
+
+
+
+
