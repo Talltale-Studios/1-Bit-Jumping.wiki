@@ -2,7 +2,7 @@
 
 [Weapons](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Weapons)
 
-[Weapon Special Techniques](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Weapon-Special-Techniques)
+[Weapon Special Attacks](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Weapon-Special-Attacks)
 
 [Items](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Items)
 
