@@ -39,7 +39,10 @@ Hold to channel Charged Dash
 ## DASH/CHARGED DASH
 Tap to cast Dash, hold to channel Charged Dash
 
+## CYBERJACK
+Hold to use the [Cyberjack](https://github.com/Talltale-Studios/1-Bit-Jumping/wiki/Cyberjack).
 
+## INTERACT
 
 
 
