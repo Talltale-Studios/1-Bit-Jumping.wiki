@@ -72,4 +72,3 @@ Unlocked by the Climbing Claws Module. Cling to walls, slide down them, and leap
 Holding LEFT while against a wall will allow the player to cling to walls on their left. Holding RIGHT while against a wall will allow the player to cling to walls on their right. Climbing Claws cannot be used to cling to forcefields. Holding DOWN while clinging to a wall will allow the player to slide down the wall. Tapping JUMP while clinging to a wall will allow the player to leap off of the wall at an upwards 45° angle in the opposite direction of the wall.
 
 Wall Climbing also upgrades Dash and Charged Dash, allowing them to be used while clinging to a wall.
-
