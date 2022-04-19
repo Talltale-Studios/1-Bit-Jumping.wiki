@@ -39,7 +39,7 @@ The Player can deactivate any Ability at any time in the Game Menu if they would
 Abilities do not cost Energy to use.
 
 ## Energy Collection
-Unlocked by the Energy Collection Module. Allows the collection of Energy by hitting opponents with melee attacks, hitting Batteries and collecting Energy Globules.
+Unlocked by the Energy Collection Module. Allows the collection of Energy by hitting opponents with melee attacks and collecting Energy Globules obtained from damaging Batteries.
 
 ## Double Jump
 Unlocked by the Double Jump Module. Cast with JUMP while in mid-air. Allows the user to execute a second jump while in the air.
