@@ -36,6 +36,8 @@ Abilities are skills that make traversing the game world easier. These skills ar
 
 The Player can deactivate any Ability at any time in the Game Menu if they would prefer to play without them.
 
+Abilities do not cost Energy to use.
+
 ## Energy Collection
 Unlocked by the Energy Collector Module. Allows the collection of Energy by hitting opponents with melee attacks and collecting Energy Globules.
 
